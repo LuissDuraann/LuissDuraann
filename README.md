@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://luxascent.net/public/luissduraann/luis-duran-retrato.jpg" width="140" alt="Luis Durán">
-
 # Luis Alfredo Durán Flores
 
 **Desarrollador full stack · Industria 4.0 · IT Support Assistant en TIM**
